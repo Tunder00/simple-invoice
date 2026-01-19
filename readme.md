@@ -33,8 +33,8 @@ Spring Boot → Python (for invoice calculations)
 - React portals for modal-based UI
 
 ## Notes
-PDF export was intentionally excluded to keep the project focused on core application logic and service communication.
-1st import the sql file into a schema invoice_app the table name should be invoices
-then 1st run the python services by command "uvicorn main:app --reload --port 8000"
-2nd run java springboot application
-3rd run the react to get the output
+PDF export was intentionally excluded to keep the project focused on core application logic and service communication. <br>
+1st import the sql file into a schema invoice_app the table name should be invoices, there is a sql file which has invoices table structure <br>
+then 1st run the python services by command "uvicorn main:app --reload --port 8000" <br>
+2nd run java springboot application <br>
+3rd run the react to get the output <br>
